@@ -42,7 +42,7 @@
     <rect x="0" y="0" width="64" height="27" rx="13.5" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8" stroke-width="1.5" />
     <text x="32" y="18" text-anchor="middle" fill="#7DD3FC"
           font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
-          font-size="13.5" font-weight="700">v0.1.0</text>
+          font-size="13.5" font-weight="700">v0.2.0</text>
   </g>
 
   <!-- High-Contrast Readable Subtitle -->
