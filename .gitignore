@@ -1,0 +1,8 @@
+bin/
+*.exe
+*.jsonl
+!examples/*.jsonl
+*.out
+coverage.txt
+.env
+.env.*
